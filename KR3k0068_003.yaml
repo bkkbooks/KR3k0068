@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3k0068/chant/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 跋跋右此書乃浩然翁邵文伯手鈔于鶴城所寓之怡雲軒後於野亭先生處得此本傳於伊氏奉遠樓讀書處借録之念念不忘遂梓之其樂於筆研好書成癖也如此後之似續者保之重之庶無負先生之志考中興館閣書目稱不知作者托百家雜事記之為類門舊跋亦不著年月姓氏因披閲所載多密藏異蹟雖不逮容叄五筆亦逈出雲仙諸冊矣亟訂梓之凡我同好匆與碧雲蝦共置幸甚已已竹醉日湖南毛晉漫書于白龍潭舟次
+  hash: sha256:f1bc3a3291156faa9ea093265be4effa84b73d95ee41e7297e0d1c0300a4afad
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3k0068_CHANT_003-1a.1-h}
+metadata:
+  title: 五色線
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR3k0068.xml
+hash: sha256:c1ba1e080c90dc3cc0487aa8b23804094a877c4204cc4b806cf1baa93c490eb7

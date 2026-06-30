@@ -1,0 +1,60 @@
+canonical_identifier: bkk:krp/KR3k0068/v1
+canonical_location: https://kanripo.org/bkk/KR3k0068/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 五色線
+  identifiers:
+    krp: KR3k0068
+  tags:
+    kr-categories: KR3k
+  source:
+    repository: tls-texts
+    path: data/tls/KR3k0068.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3k0068_001.yaml, hash: 'sha256:459f85a836ca2e30f77388220c4b6682dc906605cb3c889bba9ea82d4e9fbbc3'}
+  - {seq: 2, filename: KR3k0068_002.yaml, hash: 'sha256:d04eea804bcca6461c271bb1238b691ead2e9316872a5f27d1bccc954bff47da'}
+  - {seq: 3, filename: KR3k0068_003.yaml, hash: 'sha256:c1ba1e080c90dc3cc0487aa8b23804094a877c4204cc4b806cf1baa93c490eb7'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3k0068_001.markers.yaml, hash: 'sha256:7289e0990f122ce49ee6cdea02dac32d844857fae5bcf0f40446b3390c0a61d1'}
+  - {seq: 2, role: markers, filename: assets/KR3k0068_002.markers.yaml, hash: 'sha256:45ae398a39666eec42db24497024dd8bf00ffa57e1f73c9e5756cc11d8ca6c08'}
+  - {seq: 3, role: markers, filename: assets/KR3k0068_003.markers.yaml, hash: 'sha256:4e9a35e46673a3c7e336088ffe857e01126e1b657e4c125b1fbc40756ea47daf'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3k0068_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 7530
+  label: 渾天儀
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3k0068_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 9255
+  label: 投符起石
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3k0068_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 171
+  label: 跋
+  type: section
+  level: 1
+hash: sha256:291e2d30bc635a8ad9d507f305dadec7e5f54823d9c8356da57b0b1b3091e8dc
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
